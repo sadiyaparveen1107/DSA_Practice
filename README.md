@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/sadiyaparveen1107/DSA_Practice/tree/master/0004-median-of-two-sorted-arrays) |
 | [0014-longest-common-prefix](https://github.com/sadiyaparveen1107/DSA_Practice/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/sadiyaparveen1107/DSA_Practice/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/sadiyaparveen1107/DSA_Practice/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/sadiyaparveen1107/DSA_Practice/tree/master/0039-combination-sum) |
 | [0049-group-anagrams](https://github.com/sadiyaparveen1107/DSA_Practice/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/sadiyaparveen1107/DSA_Practice/tree/master/0053-maximum-subarray) |
@@ -88,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/sadiyaparveen1107/DSA_Practice/tree/master/0004-median-of-two-sorted-arrays) |
+| [0035-search-insert-position](https://github.com/sadiyaparveen1107/DSA_Practice/tree/master/0035-search-insert-position) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/sadiyaparveen1107/DSA_Practice/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [2831-find-the-longest-equal-subarray](https://github.com/sadiyaparveen1107/DSA_Practice/tree/master/2831-find-the-longest-equal-subarray) |
 ## String
